@@ -1,0 +1,1 @@
+JURFLOOR — profesjonalna strona statyczna. Pliki: index.html, style.css, script.js. Przed publikacją sprawdź zdjęcia i podmień przykładową fotografię na własną, jeśli chcesz.
